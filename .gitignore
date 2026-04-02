@@ -1,0 +1,10 @@
+vendor/
+.env
+.DS_Store
+*.log
+.vscode/
+.idea/
+node_modules/
+npm-debug.log
+.phpunit/
+build/
